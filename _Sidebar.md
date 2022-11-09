@@ -1,3 +1,3 @@
 * [[About AutoTestPrep]]
   * [[StubCodes]]
-    *  [[void sample_function]]
+    *  [[void_sample_function]]
