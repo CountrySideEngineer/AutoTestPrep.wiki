@@ -1,6 +1,7 @@
 ## void sample_function()
 
-This page describes the stub code for function like `void sample_function()`.
+This page describes the stub code for function like `void sample_function()`.  
+(A method with no return and argument.)
 
 ### stub source file
 
