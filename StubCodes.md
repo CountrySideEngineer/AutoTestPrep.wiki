@@ -4,3 +4,4 @@ The stub code depends on the definition of a method.
 Sub pages of this describe the stub method pattern.  
 
 * [void sample_function()](https://github.com/CountrySideEngineer/AutoTestPrep/wiki/void-sample_function%28%29)
+* [void sample_function(int input)](https://github.com/CountrySideEngineer/AutoTestPrep/wiki/void-sample_function%28int-input1%29)
