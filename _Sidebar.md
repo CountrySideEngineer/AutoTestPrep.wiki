@@ -2,3 +2,4 @@
   * [[StubCodes]]
     *  [[void sample_function()]]
     *  [[void sample_function(int input1)]]
+    *  [[int sample_function()]]
