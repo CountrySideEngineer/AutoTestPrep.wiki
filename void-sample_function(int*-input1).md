@@ -114,3 +114,20 @@ The naming rule of the buffer is below:
 ```C
 (argument data type without pointer) (function name)_(argument name)_return_value[STUB_BUFFER_SIZE_1][STUB_BUFFER_SIZE_2];
 ```
+
+The variable `sample_function_input_value_size[STUB_BUFFER_SIZE_1]` holds the size to copy to copy to argument.   
+To change the number of data to copy to area specified by argument pointer, edit the value in a size buffer before the stub method called, before calling a method which calls the stub method.   
+The naming rule of the buffer is below:
+`long (function name)_(argument name)_return_value_size[STUB_BUFFER_SIZE_1];`
+The value, buffer is defined as an array to be called multiple times. The macro `STUB_BUFFER_SIZE_1` to show the size of array is defined in its header file and the default value is 100.
+
+### header file
+
+The stub code in header file is like below:
+```C
+extern long sample_function_called_count;
+extern int sample_function_input_return_value[][STUB_BUFFER_SIZE_2];
+extern long sample_function_input_return_value_size[];
+
+void sample_function_init();
+```
