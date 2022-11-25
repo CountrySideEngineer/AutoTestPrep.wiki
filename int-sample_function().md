@@ -28,7 +28,7 @@ int sample_function()
 }
 ```
 
-The variable `sample_function_return_value[STUB_BUFFER_SIZE_1]` is a buffer to store the stub method will return.  
+The variable `sample_function_return_value[STUB_BUFFER_SIZE_1]` is a buffer to store the values the stub method will return each time.  
 The naming rule for the variable to store the values to store the method should return is below:
 ```C
 (function data type) (function_name)_return_value[STUB_BUFFER_SIZE_1];
