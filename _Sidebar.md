@@ -1,6 +1,7 @@
 * [[About AutoTestPrep]]
   * [[Test driver codes]]
     *  [[Google test]]
+      *  [[void sample_function()]]
   * [[StubCodes]]
     *  [[void sample_function()]]
     *  [[int sample_function()]]
