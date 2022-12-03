@@ -2,6 +2,7 @@
   * [[Test driver codes(googleTest)]]
     *  [[void test_function()]]
     *  [[int test_function()]]
+    *  [[void test_function(int input)]]
   * [[StubCodes]]
     *  [[void sample_function()]]
     *  [[int sample_function()]]
